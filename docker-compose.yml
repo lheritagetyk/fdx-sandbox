@@ -1,0 +1,13 @@
+services:
+  fdx-sandbox:
+    build: .
+    ports:
+      - "2323:2323"
+    volumes:
+      - fdx-data:/app/data
+    environment:
+      - PORT=2323
+    restart: unless-stopped
+
+volumes:
+  fdx-data:

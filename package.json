@@ -1,0 +1,16 @@
+{
+  "name": "fdx-sandbox",
+  "version": "1.0.0",
+  "description": "FDX v6.5 Sandbox - Fake Bank API Implementation",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/db/seed.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.0",
+    "uuid": "^10.0.0"
+  }
+}
